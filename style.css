@@ -1,1 +1,2 @@
-﻿/* TODO (Учасник 1): стилі для заголовка і меню */
+﻿h1 { color: #1e3a8a; text-align: center; }
+nav a { margin: 0 8px; text-decoration: none; }
